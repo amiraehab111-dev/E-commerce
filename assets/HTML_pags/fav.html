@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>favourite</title>
+  <!-- icon of template -->
+  <link rel="icon" href="../imgs/logo.jpg">
+
+
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="../css/all.min.css">
+  
+  <!-- bootstrap-css-file  -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  
+  <!-- main-stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+  
+  <!-- font-family link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+    <header>
+        <nav class="navbar fixed-top navbar-expand-lg  " id="navbar-example">
+            <div class="container">
+                <div class="logo">
+                    <img src="../imgs/logo.jpg" class=" img-fluid rounded-circle  " alt="">
+                </div>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent" data-bs-root-margin="0px 0px -80%">
+                <ul class="navbar-nav ms-auto mb-lg-0 ">
+                  <li class="nav-item">
+                    <a class="nav-link  text-capitalize   me-4" aria-current="page" href="./home.html">home</a>
+                  </li>
+                
+               
+                  <li class="nav-item">
+                    <a class="nav-link  text-capitalize  me-2" href="./account.html">my account</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link  text-capitalize   me-2" href="./about.html">about us</a>
+                  </li>
+                 
+                  <li class="nav-item">
+                    <a class="nav-link text-capitalize fw-bolder active me-2" href="./products.html">products</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-capitalize me-2" href="./categories.html">categories</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link  text-capitalize  me-2" href="./contact.html">contact us</a>
+                  </li>
+                 
+                  <div class="icons ">
+                    <a href="../HTML_pags/fav.html" class="nav-icon fw-bolder position-relative me-3">
+                        <i class="fa-solid fa-heart"></i>
+                        <span class="favorite-counter position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" 
+                              style="font-size: 0.6rem; display: none;">0</span>
+                    </a>
+                    <a href="../HTML_pags/shopping_cart.html" class="nav-icon fw-bolder active position-relative">
+                      <i class="fa fa-shopping-cart"></i>
+                      <span class="cart-counter position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" 
+                            style="font-size: 0.6rem; display: none;">0</span>
+                  </a>
+                  
+                    
+                </div>
+
+                </ul>
+              </div>
+            </div>
+          </nav>
+    </header>
+
+    <section class="favorites-section mt-5 p-5">
+        <div class="container">
+            <h2 class="mt-3 text-capitalize main-bg text-center">Your Favorite Products</h2>
+            <div class="row" id="favorites-container">
+              
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <footer class=" mt-5 p-5 ">
+        <div class="container-fluid mt-5">
+            <div class="row ">
+                <div class="col-md-4 ps-5">
+                    <div class="logo d-flex">
+                        <img src="../imgs/logo.jpg" class=" img-fluid rounded-circle  " alt="">
+                        <h2 class="m-2">Furni.</h2>
+                    </div>
+                    <div class="social">
+                      <p class="mt-3  fs-6">"Elevate your home, express your style.
+                        Shop furniture made for living."</p>
+                      <div class="social-icons">
+                        <h3 class="h4 fw-bold mb-3 position-relative">Social Media</h3>
+                        <ul class="p-2">
+                            <li class="pe-3"><i class="fa-brands fa-facebook"></i></li>
+                            <li class="pe-3"><i class="fa-brands fa-twitter"></i></li>
+                            <li class="pe-3"><i class="fa-brands fa-instagram"></i></li>
+                            <li class="pe-3"><i class="fa-brands fa-linkedin"></i></li>
+                        </ul>
+                      </div>
+    
+                    </div>
+                </div>
+                <div class="col-md-4 ">
+                    <div class="subscibe">
+                        <h3 class="h4 fw-bolder">Subscribe our Newsletter</h3>
+                        <p class=" fs-6">Don't miss out on our latest  updates and exclusive sales - join our newsletter today and stay up-to-date with all things furniture!</p> 
+                        <input class="email  d-inline-block form-control w-50" id="email" type="email" placeholder="Enter your Email" />
+                       <button class="btn text-white m-3" type="submit"><i class="fa-solid fa-envelope"></i> Subscribe</button>
+                    
+                    
+                       <h3 class=" h5 fw-bolder mt-4 mx-3">Quick Links</h3>
+                        <ul class="quick">
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#">categories</a>
+                            </li>
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#"> About Us</a>
+                            </li>
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#"> Testimonial</a>
+                            </li>
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#"> Promo</a>
+                            </li>
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#">Contact</a>
+                            </li>
+                            <li  class="mt-2">
+                                <i class="fa-solid fa-chevron-right"></i>
+                                <a href="#"> Our Partners</a>
+                            </li>
+                        </ul>
+            
+                     </div>
+    
+                   </div>
+                   <div class="col-md-4">
+                    <div class="touch">
+                        <h3 class="h4 fw-bolder ps-5 "> Get in Touch</h3>
+                         <ul>
+                            <li class="mt-3">
+                             <i class="fa-solid fa-location-dot"></i>
+                             <a href="#">A108 Adam Street, New York, NY 535022</a>
+                            </li>
+                            <li class="mt-3">
+                             <i class="fa-solid fa-envelope"></i>
+                             <a href="#">amiraehab222@gmail.com</a> 
+                            </li>
+                            <li class="mt-3">
+                             <i class="fa-solid fa-phone-volume"></i>
+                             <a href="#">+1 5589 55488 55</a>   
+                            </li>
+             
+                         </ul>
+             
+    </div>         
+    
+    
+                    </div>
+    
+    
+    
+    
+    
+            </div>
+        </div>
+    
+    
+    </footer>
+
+
+     <!-- js-bootstrap -->
+     <script src="../js/bootstrap.bundle.min.js"></script> 
+     <!-- js-main -->
+    
+    <script src="../js/products.js"></script>
+    <script src="../js/fav.js"></script>
+</body>
+</html>
